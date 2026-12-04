@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechZone - Technology That Moves You Forward</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    🎉 Free Delivery on orders over PKR 50,000 &nbsp;|&nbsp; <span>Special Offer: Up to 40% OFF</span> on selected items!
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-brand">
+        <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+        Tech<span>Zone</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="categories.html">Categories</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a href="wishlist.html" class="nav-icon" title="Wishlist">
+          <i class="fas fa-heart"></i>
+          <span class="wishlist-count">0</span>
+        </a>
+        <a href="cart.html" class="nav-icon" title="Cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count">0</span>
+        </a>
+        <div class="auth-links">
+          <a href="login.html" class="btn btn-sm btn-outline">Login</a>
+          <a href="signup.html" class="btn btn-sm btn-primary">Sign Up</a>
+        </div>
+        <div class="user-info">
+          <span class="user-name"></span>
+          <button class="logout-btn">Logout</button>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Feel Every <span class="text-gradient">Beat.</span><br>Live Every <span class="text-gradient-alt">Moment.</span></h1>
+        <p>Premium sound. Modern design.<br>Up to 40% off on selected headphones &amp; gadgets.</p>
+        <div class="hero-btns">
+          <a href="shop.html" class="btn btn-hero-primary">Shop Now</a>
+          <a href="shop.html?category=headphones" class="btn btn-hero-outline">Explore Deals</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://pngimg.com/d/headphones_PNG7645.png" alt="Premium Wireless Headphones">
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Shop by Category</h2>
+        <p>Explore our wide range of electronics</p>
+      </div>
+      <div class="categories-grid" id="categories-grid">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="section" style="background: var(--light-grey);">
+    <div class="container">
+      <div class="section-header">
+        <h2>Featured Products</h2>
+        <p>Handpicked bestsellers and trending gadgets</p>
+      </div>
+      <div class="products-grid" id="featured-products">
+        <!-- Filled by JS -->
+      </div>
+      <div style="text-align: center; margin-top: 32px;">
+        <a href="shop.html" class="btn btn-primary">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Special Offer -->
+  <section class="section">
+    <div class="container">
+      <div class="special-offer">
+        <div class="offer-inner">
+          <div class="offer-content">
+            <h2>Limited Time <span class="text-gradient">Offer</span></h2>
+            <div class="discount">40% OFF</div>
+            <p>Premium sound. Modern design.<br>Grab exclusive deals on headphones &amp; audio gear before they're gone.</p>
+            <div class="hero-btns">
+              <a href="shop.html?category=headphones" class="btn btn-hero-primary">Shop Deals</a>
+              <a href="shop.html" class="btn btn-hero-outline">Browse All</a>
+            </div>
+          </div>
+          <div class="offer-image">
+            <img src="https://pngimg.com/d/headphones_PNG7622.png" alt="Premium Headphones Deal">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose TechZone -->
+  <section class="section" style="background: var(--light-grey);">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why Choose TechZone?</h2>
+        <p>We're committed to delivering the best shopping experience</p>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon"><i class="fas fa-award"></i></div>
+          <h3>Quality Products</h3>
+          <p>Only genuine, premium electronics from trusted brands worldwide.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon"><i class="fas fa-truck"></i></div>
+          <h3>Fast Delivery</h3>
+          <p>Free delivery on orders over PKR 50,000. Quick nationwide shipping.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Secure Shopping</h3>
+          <p>Your data and payments are protected with industry-standard security.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-icon"><i class="fas fa-headset"></i></div>
+          <h3>Customer Support</h3>
+          <p>Friendly support team ready to help you 7 days a week.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-text">
+        <h2>Stay Updated</h2>
+        <p>Subscribe for exclusive deals and new product alerts.</p>
+      </div>
+      <form class="newsletter-form" id="newsletter-form">
+        <input type="email" id="newsletter-email" placeholder="Enter your email address" required>
+        <button type="submit" class="btn btn-yellow">Subscribe</button>
+      </form>
+    </div>
+    <div class="container">
+      <div id="newsletter-msg" class="form-msg"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-brand">
+            <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+            Tech<span>Zone</span>
+          </a>
+          <p>Your trusted destination for premium electronics. Quality products, competitive prices, and exceptional service.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Categories</h4>
+          <ul class="footer-links">
+            <li><a href="shop.html?category=smartphones">Smartphones</a></li>
+            <li><a href="shop.html?category=laptops">Laptops</a></li>
+            <li><a href="shop.html?category=headphones">Headphones</a></li>
+            <li><a href="shop.html?category=gaming">Gaming</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt"></i> 123 Tech Street, Karachi, Pakistan</li>
+            <li><i class="fas fa-phone"></i> +92 300 1234567</li>
+            <li><i class="fas fa-envelope"></i> support@techzone.pk</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 TechZone Electronics. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
